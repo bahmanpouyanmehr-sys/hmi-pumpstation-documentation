@@ -38,3 +38,4 @@ Konzeption und Dokumentation in Entwicklung.
 
 Dieses Projekt ist eine technische Konzeptstudie.
 Es handelt sich nicht um eine validierte industrielle Steuerungsanlage.
+Project documentation baseline established.
