@@ -1,0 +1,28 @@
+Variable;Datentyp;Einheit;Beschreibung
+LT101_Level;REAL;%;Tankfüllstand
+PT101_Pressure;REAL;bar;Systemdruck
+P101_Run;BOOL;-;Pumpe 101 läuft
+P101_Ready;BOOL;-;Pumpe 101 betriebsbereit
+P101_Fault;BOOL;-;Störung Pumpe 101
+P101_StartCmd;BOOL;-;Startanforderung Pumpe 101
+P101_StopCmd;BOOL;-;Stoppanforderung Pumpe 101
+P101_Runtime;REAL;h;Betriebsstunden Pumpe 101
+P102_Run;BOOL;-;Pumpe 102 läuft
+P102_Ready;BOOL;-;Pumpe 102 betriebsbereit
+P102_Fault;BOOL;-;Störung Pumpe 102
+P102_StartCmd;BOOL;-;Startanforderung Pumpe 102
+P102_StopCmd;BOOL;-;Stoppanforderung Pumpe 102
+P102_Runtime;REAL;h;Betriebsstunden Pumpe 102
+AutoMode;BOOL;-;Automatikbetrieb aktiv
+ManualMode;BOOL;-;Handbetrieb aktiv
+LowLevelAlarm;BOOL;-;Alarm bei niedrigem Füllstand
+TankLowLow;BOOL;-;Schutzabschaltung bei sehr niedrigem Füllstand
+ActivePump;INT;-;Aktuell ausgewählte Hauptpumpe
+NextPumpPriority;INT;-;Priorität für die nächste Pumpenauswahl
+PumpSwitchStrategy;INT;-;Ausgewählte Umschaltstrategie
+PumpSwitchActive;BOOL;-;Pumpenumschaltung aktiv
+RuntimeCheckDue;BOOL;-;Betriebsstundenprüfung fällig
+P101_StartTimeout;BOOL;-;Zeitüberschreitung beim Start von Pumpe 101
+P102_StartTimeout;BOOL;-;Zeitüberschreitung beim Start von Pumpe 102
+LowPressureAlarm;BOOL;-;Alarm bei zu niedrigem Systemdruck
+HighPressureAlarm;BOOL;-;Alarm bei zu hohem Systemdruck
